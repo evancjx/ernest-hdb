@@ -97,7 +97,7 @@ body.interactive:not(.static) .reading { display: none; }
 .schedule table { border-collapse: collapse; width: 100%; font-size: .875rem; }
 .schedule caption { text-align: left; margin-bottom: .9rem; font-weight: 550; }
 .schedule td,.schedule th { text-align: left; border-bottom: 1px solid var(--line); padding: .7rem .3rem; font-weight: 400; vertical-align: top; }
-.schedule td { white-space: nowrap; }
+.schedule td:last-child { white-space: nowrap; }
 .schedule thead { color: var(--red); }
 .schedule .fine, .fine { font-size: .8rem; line-height: 1.6; color: var(--muted); margin-top: .65rem; }
 .materials { padding-top: 0; }.materials-heading { border-top: 1px solid var(--line); padding-top: 2.5rem; }
@@ -134,7 +134,7 @@ dialog::backdrop { background: #27282280; }.dialog-top,.index-row { display: fle
   .drawing-note { left: var(--edge); bottom: calc(var(--nav) + 2.5rem + env(safe-area-inset-bottom,0px)); padding-top: .4rem; }
   .scene-footer { gap: .5rem; padding-block: .55rem; } .room-caption { left: var(--edge); right: var(--edge); width: auto; bottom: calc(var(--nav) + 3rem); padding: .85rem 1rem; }.room-caption h2 { font-size: 2rem; margin: .2rem 0; }.room-caption p { font-size: .875rem; line-height: 1.4; }.caption-facts { margin-top: .45rem; padding-top: .4rem; font-size: .6875rem; }.room-caption .file-link { margin-top: .15rem; min-height: 36px; }
   .closing-caption button { display: inline-flex; font-size: .775rem; margin-right: .7rem; min-height: 32px; }
-  .chapter-nav { justify-content: space-between; }.reading-room,.room-facts,.swatch-grid { grid-template-columns: 1fr; }.reading-room { gap: 1rem; margin-top: 2.5rem; }.reading-room:nth-child(even)>img { order: initial; }.room-facts { gap: 2rem; }.swatch-grid { gap: 1.5rem; }.schedule table { font-size: .8125rem; }.room-meta { gap: .85rem; }.room-facts p { font-size: .9375rem; }
+  .chapter-nav { justify-content: space-between; }.reading-room,.room-facts,.swatch-grid { grid-template-columns: 1fr; }.reading-room { gap: 1rem; margin-top: 2.5rem; }.reading-room:nth-child(even)>img { order: initial; }.room-facts { gap: 2rem; grid-template-columns: minmax(0,1fr); }.swatch-grid { gap: 1.5rem; }.schedule table { font-size: .8125rem; }.room-meta { gap: .85rem; }.room-facts p { font-size: .9375rem; }
 }
 @media(max-width:370px) { .masthead .monogram { display: none; }.wordmark { font-size: .9rem; }.masthead nav { gap: .4rem; }.masthead button { font-size: .75rem; }.room-caption p { display: none; }.room-caption .caption-facts { font-size: .6875rem; } }
 @media(max-height:660px) and (min-width:701px) { .sheet-heading,.closing-caption { top: 6rem; }.project-spec { margin: .65rem 0; }.project-spec div { padding: .18rem 0; }.sheet-heading h1,.closing-caption h2 { font-size: clamp(2.5rem,4.4vw,3.5rem); margin: .8rem 0; } }
