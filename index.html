@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ec">
+  <title>Ernest HDB · Apartment study</title>
+  <meta name="description" content="Explore a five-room HDB point-block end flat through its architectural plan, section and furnished rooms.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+  <a class="skip" href="#room-facts">Skip to room schedule</a>
+  <header class="masthead">
+    <a class="wordmark" href="#" aria-label="Ernest HDB, return to drawing"><span class="monogram" aria-hidden="true"></span><span class="wordmark-name">Ernest HDB</span></a>
+    <span class="masthead-note">Apartment study</span>
+    <nav aria-label="Project navigation"><button id="index-button">Room index <span aria-hidden="true">＋</span></button><button id="mode-button" aria-pressed="false">Reading view</button></nav>
+  </header>
+  <div class="stage" id="stage" aria-label="Architectural walkthrough">
+    <div id="scene-frame">
+      <img id="poster" width="1100" height="800" src="assets/plan.webp" alt="Plan of the five-room end flat with three bedrooms, two bathrooms, a kitchen and balconies.">
+      <canvas id="scene" role="img" aria-label="Scroll-controlled apartment model"></canvas>
+      <div class="grain" aria-hidden="true"></div>
+    </div>
+    <div id="load-state" role="status"><span id="load-label">Preparing the model…</span></div>
+    <div class="sheet-heading" id="sheet-heading">
+      <span class="eyebrow">Residential architecture</span>
+      <h1>Ernest <em>HDB</em></h1>
+      <p class="standfirst">A five-room point-block end flat, drawn from the supplied plan and furnished in oak and pale stone.</p>
+      <dl class="project-spec"><div><dt>Plan type</dt><dd>Point block · end</dd></div><div><dt>Overall dimensions</dt><dd>11.20 × 13.25 m</dd></div><div><dt>Bedrooms</dt><dd>Three</dd></div></dl>
+      <a class="begin" href="#walk">Enter the apartment <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="sheet-controls" id="sheet-controls"><span id="sheet-name">A–101 / Floor plan</span><button id="section-button" aria-pressed="false">Section cut <span id="cut-label">1.20 m</span></button></div>
+    <div class="drawing-note" id="drawing-note"><span>Five-room end flat</span><span>Dimensions in metres</span></div>
+    <aside class="room-caption" id="room-caption" aria-label="Current room" inert>
+      <span class="eyebrow" id="room-kicker"></span><h2 id="room-title"></h2><p id="room-description"></p>
+      <div class="caption-facts" id="caption-facts"></div><button class="file-link" id="room-file-button">Room file <span aria-hidden="true">＋</span></button>
+    </aside>
+    <div class="closing-caption" id="closing-caption" inert><span class="eyebrow">Material plan</span><h2>Ernest <em>HDB</em></h2><p>The full apartment in its proposed finishes.</p><button id="closing-index">Open room index</button> <button id="restart-button">Return to drawing</button></div>
+    <div class="scene-footer"><span id="chapter-count">A–101 / 12 views</span><span id="scene-status">Apartment plan</span><span id="material-status">Ink on paper</span></div>
+  </div>
+  <main>
+    <div class="scroll-story" id="scroll-story"><div id="walk" class="walk-anchor"></div><p class="sr-only">Scroll through the model or choose a chapter in the navigation below. Reading view presents the same rooms as still images.</p></div>
+    <section class="reading" id="reading" aria-labelledby="reading-title">
+      <div class="reading-intro" id="read-plan"><span class="eyebrow">Apartment study / A–101</span><h1 id="reading-title">Ernest <em>HDB</em></h1><p>Twelve views through a five-room HDB end flat. The living and dining views share one open space.</p>
+        <p id="render-notice" role="status" hidden></p>
+        <nav id="reading-links" aria-label="Room stills"><a href="#read-entry">Access balcony & entrance</a>
+<a href="#read-dining">Dining</a>
+<a href="#read-living">Living room</a>
+<a href="#read-balcony">Balcony</a>
+<a href="#read-bedroom2">Bedroom 2</a>
+<a href="#read-bedroom3">Bedroom 3</a>
+<a href="#read-master">Main bedroom</a>
+<a href="#read-masterbath">Bath / WC 1</a>
+<a href="#read-kitchen">Kitchen</a>
+<a href="#read-bath2">Bath / WC 2</a>
+<a href="#read-service">Service balcony</a>
+<a href="#read-store">Store / pantry</a><a href="#read-closing">Material plan</a><a href="#room-facts">Room schedule</a></nav>
+        <img src="assets/plan.webp" width="1100" height="800" alt="Redrawn five-room end-flat plan with dimensions in metres.">
+      </div>
+      <div id="reading-chapters"><article class="reading-room" id="read-entry" data-reading-room="entry">
+    <img src="assets/still-entry.webp" width="1100" height="800" loading="lazy" alt="Access balcony & entrance with the proposed concrete finish.">
+    <div><span class="eyebrow">M-03 / concrete</span><h2>Access balcony & entrance</h2><p>The access balcony meets a timber entrance door at the 100 mm drop marked on the drawing.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>100 mm entrance drop marked on plan</dd></div></dl>
+      <button class="file-link" data-file="entry" data-from-chapter="1">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-dining" data-reading-room="dining">
+    <img src="assets/still-dining.webp" width="1100" height="800" loading="lazy" alt="Dining with the proposed oak finish.">
+    <div><span class="eyebrow">M-01 / oak</span><h2>Dining</h2><p>A sofa, low oak table and dining setting occupy the long room between the access balcony and the balcony doors.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>6.95 m on the longitudinal dimension chain</dd></div></dl>
+      <button class="file-link" data-file="living" data-from-chapter="2">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-living" data-reading-room="living">
+    <img src="assets/still-living.webp" width="1100" height="800" loading="lazy" alt="Living room with the proposed oak finish.">
+    <div><span class="eyebrow">M-01 / oak</span><h2>Living room</h2><p>A sofa, low oak table and dining setting occupy the long room between the access balcony and the balcony doors.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>6.95 m on the longitudinal dimension chain</dd></div></dl>
+      <button class="file-link" data-file="living" data-from-chapter="3">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-balcony" data-reading-room="balcony">
+    <img src="assets/still-balcony.webp" width="1100" height="800" loading="lazy" alt="Balcony with the proposed travertine finish.">
+    <div><span class="eyebrow">M-04 / travertine</span><h2>Balcony</h2><p>A small outdoor seat sits just beyond the sliding leaves. The floor is 50 mm below the main finish level.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>1.60 m balcony depth marked on plan</dd></div></dl>
+      <button class="file-link" data-file="balcony" data-from-chapter="4">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-bedroom2" data-reading-room="bedroom2">
+    <img src="assets/still-bedroom2.webp" width="1100" height="800" loading="lazy" alt="Bedroom 2 with the proposed oak finish.">
+    <div><span class="eyebrow">M-01 / oak</span><h2>Bedroom 2</h2><p>An oak-framed bed and soft linen sit beneath the bedroom window.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>3.00 × 4.40 m on drawing dimension chains</dd></div></dl>
+      <button class="file-link" data-file="bedroom2" data-from-chapter="5">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-bedroom3" data-reading-room="bedroom3">
+    <img src="assets/still-bedroom3.webp" width="1100" height="800" loading="lazy" alt="Bedroom 3 with the proposed oak finish.">
+    <div><span class="eyebrow">M-01 / oak</span><h2>Bedroom 3</h2><p>The second bedroom on this façade has a narrow entrance beside the main-bedroom door.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>2.70 × 4.40 m on drawing dimension chains</dd></div></dl>
+      <button class="file-link" data-file="bedroom3" data-from-chapter="6">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-master" data-reading-room="master">
+    <img src="assets/still-master.webp" width="1100" height="800" loading="lazy" alt="Main bedroom with the proposed oak finish.">
+    <div><span class="eyebrow">M-01 / oak</span><h2>Main bedroom</h2><p>The entry turns around a recessed lobby. An adjoining bath opens off the bedroom.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>3.00 m on the main-bedroom depth chain</dd></div></dl>
+      <button class="file-link" data-file="master" data-from-chapter="7">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-masterbath" data-reading-room="masterbath">
+    <img src="assets/still-masterbath.webp" width="1100" height="800" loading="lazy" alt="Bath / WC 1 with the proposed travertine finish.">
+    <div><span class="eyebrow">M-02 / travertine</span><h2>Bath / WC 1</h2><p>A compact en-suite uses pale mineral finishes and a folded door at the bedroom threshold.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.40 m estimated</dd></div><div><dt>Plan</dt><dd>1.60 m on the bath depth chain</dd></div></dl>
+      <button class="file-link" data-file="masterbath" data-from-chapter="8">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-kitchen" data-reading-room="kitchen">
+    <img src="assets/still-kitchen.webp" width="1100" height="800" loading="lazy" alt="Kitchen with the proposed travertine finish.">
+    <div><span class="eyebrow">M-02 / travertine</span><h2>Kitchen</h2><p>Warm timber fronts and pale stone run along the back of the kitchen. The service balcony and shelter open off opposite ends.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.40 m estimated</dd></div><div><dt>Plan</dt><dd>2.40 m on the depth chain, plus the outer wall</dd></div></dl>
+      <button class="file-link" data-file="kitchen" data-from-chapter="9">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-bath2" data-reading-room="bath2">
+    <img src="assets/still-bath2.webp" width="1100" height="800" loading="lazy" alt="Bath / WC 2 with the proposed travertine finish.">
+    <div><span class="eyebrow">M-02 / travertine</span><h2>Bath / WC 2</h2><p>The second bath shares a plumbing wall with the en-suite and opens toward the kitchen.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.40 m estimated</dd></div><div><dt>Plan</dt><dd>1.70 m on the bath depth chain</dd></div></dl>
+      <button class="file-link" data-file="bath2" data-from-chapter="10">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-service" data-reading-room="service">
+    <img src="assets/still-service.webp" width="1100" height="800" loading="lazy" alt="Service balcony with the proposed travertine finish.">
+    <div><span class="eyebrow">M-04 / travertine</span><h2>Service balcony</h2><p>An opening off the kitchen leads to the separate utility area shown on the plan.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.40 m estimated</dd></div><div><dt>Plan</dt><dd>2.00 m on the service-bay width chain</dd></div></dl>
+      <button class="file-link" data-file="service" data-from-chapter="11">Room file <span aria-hidden="true">＋</span></button>
+    </div></article>
+<article class="reading-room" id="read-store" data-reading-room="store">
+    <img src="assets/still-store.webp" width="1100" height="800" loading="lazy" alt="Store / pantry with the proposed concrete finish.">
+    <div><span class="eyebrow">M-03 / concrete</span><h2>Store / pantry</h2><p>The drawn shelter enclosure is fitted as an illustrative pantry with shallow storage shelves.</p>
+      <dl class="reading-facts"><div><dt>Ceiling</dt><dd>2.60 m estimated</dd></div><div><dt>Plan</dt><dd>2.10 m on the shelter-bay width chain</dd></div></dl>
+      <button class="file-link" data-file="store" data-from-chapter="12">Room file <span aria-hidden="true">＋</span></button>
+    </div></article></div><!-- END READING -->
+      <figure class="reading-ending" id="read-closing"><figcaption><span class="eyebrow">A–101</span><h2>Material plan</h2></figcaption><img src="assets/materialized-plan.webp" width="1100" height="800" loading="lazy" alt="Overhead view of the apartment showing the proposed oak boards, stone floors and furniture."></figure>
+    </section>
+    <section class="room-facts" id="room-facts" aria-labelledby="facts-title" tabindex="-1">
+      <div><span class="eyebrow">Room schedule / A–102</span><h2 id="facts-title">Dimensions &amp; levels</h2><p>The drawing gives overall dimension lines of 11.20 × 13.25 m. The footprint steps in around the bedrooms and balconies.</p><p>The balcony and entrance have marked drops of 50 mm and 100 mm. Ceiling and opening heights are estimates. Finishes, furnishings, daylight and the exterior view are design proposals.</p></div>
+      <div class="schedule"><table><caption>Room dimensions and assumed ceiling heights in metres</caption><thead><tr><th scope="col">Space</th><th scope="col">Plan reference</th><th scope="col">Ceiling ≈</th></tr></thead><tbody id="schedule-rows"><tr><th scope="row">Access balcony & entrance</th><td>100 mm entrance drop marked on plan</td><td>2.60 m</td></tr>
+<tr><th scope="row">Living / dining</th><td>6.95 m on the longitudinal dimension chain</td><td>2.60 m</td></tr>
+<tr><th scope="row">Balcony</th><td>1.60 m balcony depth marked on plan</td><td>2.60 m</td></tr>
+<tr><th scope="row">Bedroom 2</th><td>3.00 × 4.40 m on drawing dimension chains</td><td>2.60 m</td></tr>
+<tr><th scope="row">Bedroom 3</th><td>2.70 × 4.40 m on drawing dimension chains</td><td>2.60 m</td></tr>
+<tr><th scope="row">Main bedroom</th><td>3.00 m on the main-bedroom depth chain</td><td>2.60 m</td></tr>
+<tr><th scope="row">Bath / WC 1</th><td>1.60 m on the bath depth chain</td><td>2.40 m</td></tr>
+<tr><th scope="row">Bath / WC 2</th><td>1.70 m on the bath depth chain</td><td>2.40 m</td></tr>
+<tr><th scope="row">Kitchen</th><td>2.40 m on the depth chain, plus the outer wall</td><td>2.40 m</td></tr>
+<tr><th scope="row">Service balcony</th><td>2.00 m on the service-bay width chain</td><td>2.40 m</td></tr>
+<tr><th scope="row">Store / pantry</th><td>2.10 m on the shelter-bay width chain</td><td>2.60 m</td></tr></tbody></table></div>
+    </section>
+    <section class="materials" id="materials"><div class="materials-heading"><span class="eyebrow">Finish schedule</span><h2>Proposed materials</h2></div>
+      <div class="swatch-grid"><article><div class="swatch oak" aria-hidden="true"></div><h3>Oak</h3><p>Matte timber boards for living and sleeping areas.</p></article><article><div class="swatch stone" aria-hidden="true"></div><h3>Honed travertine</h3><p>Pale, honed stone in the kitchen and wet rooms.</p></article><article><div class="swatch plaster" aria-hidden="true"></div><h3>Warm plaster</h3><p>Fine-grained walls paired with timber joinery and slender frames.</p></article></div>
+    </section>
+    <footer class="page-footer"><a class="wordmark" href="#">Ernest HDB</a><button id="footer-restart">Return to drawing</button></footer>
+  </main>
+  <nav class="chapter-nav" id="chapter-nav" aria-label="Walkthrough chapters"><div class="progress-track" aria-hidden="true"><div id="progress"></div></div><button id="previous-chapter" aria-label="Previous chapter">Previous</button><select id="chapter-select" aria-label="Choose a chapter"></select><div id="chapter-buttons"></div><button id="next-chapter" aria-label="Next chapter">Next</button></nav>
+  <dialog id="room-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow" id="dialog-eyebrow">Room files</span><button id="close-dialog" aria-label="Close room file">Close ×</button></div><h2 id="dialog-title">Room index</h2><div id="dialog-content"></div></dialog>
+  <script type="module" src="assets/experience.mjs"></script>
+</body></html>

@@ -1,0 +1,38 @@
+ERNEST HDB — ASSET PROVENANCE
+
+Three.js 0.169.0, https://github.com/mrdoob/three.js
+Copyright 2010-2024 Three.js Authors. MIT licensed.
+The complete third-party notice is in assets/THREE-LICENSE.txt.
+Vendored build: assets/three.module.min.js. No runtime CDN dependency.
+
+The apartment model, furniture, planting, joinery, architectural drawings,
+and procedural plaster and textile surfaces were created for this project.
+Chapter stills are rendered from the shared apartment model. Type uses the
+visitor's system serif, sans-serif and monospace faces.
+
+The following materials and environment are distributed under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+White Oak Veneer, Jenelle van Heerden / Poly Haven. Colour, OpenGL normal,
+and roughness converted to WebP. Physical repeat 0.50 m.
+https://polyhaven.com/a/white_oak_veneer
+
+Oak Wood Planks, Dimitrios Savva / Poly Haven. Colour, OpenGL normal,
+and roughness converted to WebP. Physical repeat 1.20 m.
+https://polyhaven.com/a/oak_wood_planks
+
+Roof Garden, Andreas Mischok / Poly Haven. Illustrative environment and
+reflection reference. Panorama resampled and encoded as WebP.
+https://polyhaven.com/a/roof_garden
+https://polyhaven.com/license
+
+Travertine 009 by ambientCG. Procedural PBR colour, OpenGL normal and
+roughness maps converted to WebP. Physical repeat 1.20 m.
+https://ambientcg.com/a/Travertine009
+https://docs.ambientcg.com/license/
+
+The apartment layout is reconstructed from documents supplied by the owner.
+This edition contains a redrawn model with estimated dimensions and
+opening sizes. The owner retains their rights to the source material.
+
+The optional Casa Serra repository was not used or copied.
