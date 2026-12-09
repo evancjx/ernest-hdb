@@ -402,7 +402,7 @@ export function furnishHome({THREE,scene,world:planWorld,mat,meshBox:sceneBox,ed
       if(lamp)bedsideLamp(0,0,id,.44);else book(0,0,.21,.15,id,.44,'#8d745a',.08);
     });
   }
-  bedside(1.23,4.98,'master');bedside(3.42,4.94,'master',false);
+  bedside(1.23,4.98,'master');
   bedside(6.03,.80,'bedroom2');bedside(4.39,.79,'bedroom3',false);
   // Desk, shelf, dimmable lamp, notebook, stool and framed botanical print.
   place(4.82,2.46,2.46,3.60,PI,()=>{

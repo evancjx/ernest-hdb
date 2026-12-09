@@ -358,8 +358,8 @@ function textPlane(text,x,z,width=1.6,options={}) {
   label.renderOrder=8;scene.add(label);labelMaterials.push(material);return label;
 }
 for(const room of rooms) {
-  const names={living:'LIVING / DINING',entry:'ACCESS BALCONY',recess:'RECESS',masterbath:'BATH / W.C. 1',bath2:'BATH / W.C. 2',store:'STORE / PANTRY',service:'SERVICE BALCONY'};
-  const widths={entry:1.52,recess:1.0,bedroom2:1.67,bedroom3:1.65,bath2:1.30,masterbath:1.30,service:1.62,store:1.35,balcony:1.50};
+  const names={living:'LIVING / DINING',entry:'ACCESS BALCONY',recess:'AIR-CON LEDGE',masterbath:'BATH / W.C. 1',bath2:'BATH / W.C. 2',store:'STORE / PANTRY',service:'SERVICE BALCONY'};
+  const widths={entry:1.52,recess:1.72,bedroom2:1.67,bedroom3:1.65,bath2:1.30,masterbath:1.30,service:1.62,store:1.35,balcony:1.50};
   textPlane(names[room.id]||room.name.toUpperCase(),...room.label,widths[room.id]??1.90);
 }
 const annotationMat=new THREE.LineBasicMaterial({color:red,transparent:true,opacity:.85});labelMaterials.push(annotationMat);
@@ -378,7 +378,7 @@ function dimension(axis, first, last, edge, direction, label) {
   const text=textPlane(label,center[0],center[1],1.55,{color:red});
   if (axis==='z') text.rotation.z=Math.PI/2;
 }
-// Overall printed dimension chains. The envelope includes the exterior recesses.
+// The dimension endpoints follow the overall chains printed on the supplied drawing.
 dimension('x',0,11.20,0,-1,'11.20 m');
 dimension('z',0,13.25,0,-1,'13.25 m');
 // This graphic scale follows the geometry and is independent of browser zoom.
